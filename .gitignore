@@ -23,3 +23,5 @@ venv/
 # Logs
 *.log
 data/processed/data_quality_report.txt
+
+data/processed/*.csv
