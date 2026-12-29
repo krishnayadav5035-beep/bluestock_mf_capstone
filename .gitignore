@@ -26,3 +26,5 @@ data/processed/data_quality_report.txt
 
 data/processed/*.csv
 reports/charts/*.html
+__pycache__/
+__pycache__/
