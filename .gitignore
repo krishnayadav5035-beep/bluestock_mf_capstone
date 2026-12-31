@@ -28,3 +28,4 @@ data/processed/*.csv
 reports/charts/*.html
 __pycache__/
 __pycache__/
+*.pbix
